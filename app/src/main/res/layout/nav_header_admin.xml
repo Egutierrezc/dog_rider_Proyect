@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Define el layout para la cabecera del menú de navegación del Administrador.
+  Su diseño es ligeramente diferente al de los otros roles, con el contenido alineado abajo.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_header_container"
+    android:layout_width="match_parent"
+    android:layout_height="192dp"
+    android:background="@color/dorado_principal"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark">
+
+    <!-- Imagen de perfil del administrador. -->
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/nav_profile_image"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:contentDescription="Imagen de perfil del administrador"
+        android:src="@drawable/ic_admin_panel" />
+
+    <!-- Nombre del usuario admin. Se rellena desde el código. -->
+    <TextView
+        android:id="@+id/nav_user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+        tools:text="Administrador" />
+
+    <!-- Correo del usuario admin. Se rellena desde el código. -->
+    <TextView
+        android:id="@+id/nav_user_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="admin@dogrider.com" />
+
+</LinearLayout>

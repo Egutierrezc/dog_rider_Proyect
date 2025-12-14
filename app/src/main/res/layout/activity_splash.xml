@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  OJO, YO DEL FUTURO: Este archivo de layout está INTENCIONALMENTE casi vacío.
+
+  Esta aplicación utiliza la API moderna de SplashScreen de Android 12+.
+  Con esta API, la apariencia de la pantalla de inicio (el ícono y el color de fondo)
+  NO se define aquí, sino en el TEMA de la aplicación, específicamente en el archivo
+  'res/values/themes.xml', bajo el estilo "Theme.App.Starting".
+
+  La SplashActivity en el código Kotlin se encarga de la transición, pero nunca
+  llega a mostrar el contenido de este layout.
+
+  NO AÑADAS VISTAS AQUÍ. Si quieres cambiar el ícono de la splash screen, modifica
+  el atributo <item name="windowSplashScreenAnimatedIcon"> en themes.xml.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SplashActivity">
+
+</androidx.constraintlayout.widget.ConstraintLayout>

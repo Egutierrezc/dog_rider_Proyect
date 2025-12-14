@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Layout para un único ítem en una lista de paseos (usado en el Historial y en Paseos Disponibles).
+  Muestra un resumen de la información del paseo y su estado actual.
+-->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/walkCardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="8dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginBottom="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Icono decorativo para el paseo. -->
+        <ImageView
+            android:id="@+id/walkIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_dog_walk"
+            android:contentDescription="Icono de paseo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/verde_principal" />
+
+        <!-- Sección de Información (Fecha, Duración, Precio) -->
+        <TextView
+            android:id="@+id/walkDateTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle1"
+            app:layout_constraintEnd_toStartOf="@+id/walkStatusTextView"
+            app:layout_constraintStart_toEndOf="@+id/walkIcon"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="25 de Diciembre, 2024" />
+
+        <TextView
+            android:id="@+id/walkDurationTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
+            android:textColor="@color/texto_secundario"
+            app:layout_constraintEnd_toStartOf="@+id/walkStatusTextView"
+            app:layout_constraintStart_toEndOf="@+id/walkIcon"
+            app:layout_constraintTop_toBottomOf="@+id/walkDateTextView"
+            tools:text="60 minutos" />
+
+        <TextView
+            android:id="@+id/walkPriceTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
+            android:textColor="@color/texto_secundario"
+            app:layout_constraintEnd_toStartOf="@+id/walkStatusTextView"
+            app:layout_constraintStart_toEndOf="@+id/walkIcon"
+            app:layout_constraintTop_toBottomOf="@+id/walkDurationTextView"
+            tools:text="Precio: $20.000" />
+
+        <!-- Chip de estado del paseo. Su color se asigna desde el código. -->
+        <TextView
+            android:id="@+id/walkStatusTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/chip_background_blue"
+            android:paddingStart="10dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="4dp"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Aceptado" />
+
+        <!-- Botón de Chat. Su visibilidad se controla desde el código. -->
+        <ImageButton
+            android:id="@+id/chatButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Abrir chat"
+            android:padding="8dp"
+            android:src="@drawable/ic_chat"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/walkStatusTextView"
+            app:tint="@color/verde_principal"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

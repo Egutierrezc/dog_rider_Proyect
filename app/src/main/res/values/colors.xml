@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nueva Paleta de Colores -->
+    <color name="verde_principal">#16ec66</color> <!-- Verde brillante y energético -->
+    <color name="verde_claro">#56fb93</color>
+    
+    <color name="dorado_principal">#efb810</color> <!-- Dorado principal -->
+    <color name="dorado_oscuro">#d4a413</color>
+    <color name="dorado_claro">#f3c332</color>
+
+    <!-- Colores Base (se mantienen) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores Funcionales -->
+    <color name="rojo_error">#D32F2F</color> <!-- Rojo para errores -->
+    <color name="color_error">#D32F2F</color> <!-- Alias, por si se usa en otra parte -->
+
+    <!-- Colores de Texto (se mantienen) -->
+    <color name="texto_primario">#D9000000</color>
+    <color name="texto_secundario">#8A000000</color>
+
+    <!-- Fondos y Superficies (se mantienen) -->
+    <color name="fondo_app">#F5F5F5</color>
+    <color name="superficie_card">#FFFFFFFF</color>
+
+</resources>

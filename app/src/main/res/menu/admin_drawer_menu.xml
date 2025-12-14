@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Define los ítems para el menú de navegación lateral (Drawer) del rol de Administrador.
+  Es utilizado por el NavigationView en "activity_admin_dashboard.xml".
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_admin_wallet"
+            android:icon="@drawable/ic_wallet"
+            android:title="Ver Ingresos" />
+        <item
+            android:id="@+id/nav_admin_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Cerrar Sesión" />
+    </group>
+</menu>

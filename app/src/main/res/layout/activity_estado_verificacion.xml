@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Layout para la pantalla de "Estado de Verificación".
+  Muestra al paseador si su cuenta está pendiente, rechazada o si hay un error.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_app"
+    android:padding="24dp"
+    tools:context=".EstadoVerificacionActivity">
+
+    <!--
+      Los elementos principales (ícono, título, mensaje) están vinculados en una cadena vertical
+      con el estilo "packed". Esto los mantiene agrupados y centrados verticalmente en la pantalla.
+    -->
+
+    <ImageView
+        android:id="@+id/statusIconImageView"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:contentDescription="Icono de estado de la verificación"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/statusTitleTextView"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:src="@drawable/ic_pending" />
+
+    <TextView
+        android:id="@+id/statusTitleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textAppearance="@style/TextAppearance.MaterialComponents.Headline5"
+        android:textColor="@color/texto_primario"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/statusIconImageView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/statusMessageTextView"
+        tools:text="Cuenta Pendiente" />
+
+    <TextView
+        android:id="@+id/statusMessageTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintTop_toBottomOf="@+id/statusTitleTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/retryButton"
+        tools:text="Tu cuenta está siendo revisada por nuestro equipo. Te notificaremos cuando sea aprobada." />
+
+    <!--
+      Botón de "Reintentar". Su visibilidad se controla desde el código.
+      Solo aparece si el estado de la solicitud es "Rechazado".
+    -->
+    <Button
+        android:id="@+id/retryButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Volver a Enviar Solicitud"
+        android:visibility="gone"
+        app:backgroundTint="@color/verde_principal"
+        app:layout_constraintTop_toBottomOf="@+id/statusMessageTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/logoutButton"
+        tools:visibility="visible"/>
+
+    <!-- Botón para cerrar sesión, anclado a la parte inferior de la pantalla. -->
+    <Button
+        android:id="@+id/logoutButton"
+        style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cerrar Sesión"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

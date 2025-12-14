@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    OJO, YO DEL FUTURO: ¡ESTE ARCHIVO ES CÓDIGO MUERTO!
+
+    Este menú fue diseñado para la barra de herramientas del rol "Paseador", pero la versión
+    actual de la app usa un panel de navegación lateral (Drawer) para todas estas acciones.
+
+    Este archivo no se está usando en ninguna parte.
+
+    RECOMENDACIÓN: Elimina este archivo para limpiar el proyecto.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_wallet"
+        android:title="Mi Cartera"
+        android:icon="@drawable/ic_wallet"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_walk_history"
+        android:title="Mi Historial"
+        android:icon="@drawable/ic_history"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_profile"
+        android:title="Mi Perfil"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Cerrar Sesión"
+        app:showAsAction="never" />
+
+</menu>

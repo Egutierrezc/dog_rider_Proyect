@@ -1,0 +1,43 @@
+# Archivos de compilación generados por Gradle
+*.apk
+*.aab
+*.ap_
+
+# Archivos generados por Android Studio
+.gradle
+build/
+
+# Archivos de configuración local (rutas de SDK, claves de API, etc.)
+local.properties
+
+# Archivos del IDE (IntelliJ / Android Studio)
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/workspace.xml
+*.iml
+*.ipr
+*.iws
+
+# Archivos de sistema operativo
+.DS_Store
+
+# Archivos de registro y caché
+/captures/
+*.log
+
+# Archivos de firma de claves (¡MUY IMPORTANTE!)
+*.jks
+*.keystore
+
+# Archivo de configuración de Firebase (¡MUY IMPORTANTE!)
+google-services.json
+
+# Archivos de profiling y trazas de rendimiento
+/trace/
+*.hprof
+
+# Archivos generados por el NDK de Android
+.externalNativeBuild/

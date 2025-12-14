@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ... (Permisos sin cambios) ... -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DogRiderReal">
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" />
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.App.Starting">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegistroPaseadorActivity" />
+        <activity android:name=".ListaMascotasActivity" />
+        <activity android:name=".AnadirMascotaActivity" />
+        <activity android:name=".VerificacionAdminActivity" />
+        <activity android:name=".RegistroDuenioActivity" />
+        <activity android:name=".SolicitarPaseoActivity" />
+        <activity android:name=".InicioPaseadorActivity" />
+        <activity android:name=".DetallePaseoActivity" />
+        <activity android:name=".AdminDashboardActivity" />
+        <activity android:name=".UserManagementActivity" />
+        <activity android:name=".ChatActivity" />
+        <activity android:name=".WalkHistoryActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".EditarMascotaActivity" />
+        <activity android:name=".WalletActivity" />
+        <activity android:name=".AdminWalletActivity" />
+        <activity android:name=".PagoActivity" />
+        <activity android:name=".MapActivity" />
+        <activity android:name=".EstadoVerificacionActivity" />
+        <!-- SOLUCIÓN: Se declara la nueva actividad para editar la solicitud. -->
+        <activity android:name=".EditarSolicitudActivity" />
+
+
+        <!-- ... (Servicios sin cambios) ... -->
+        <service
+            android:name=".ServicioMensajeriaFirebase"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <service android:name=".LocationService" android:foregroundServiceType="location"/>
+
+    </application>
+
+</manifest>

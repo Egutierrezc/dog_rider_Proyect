@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Menú para la barra de herramientas de la pantalla de Chat.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!--
+      Este ítem es un ejemplo de una implementación avanzada.
+      En lugar de un ícono simple, usa `app:actionLayout` para inflar un layout XML completo
+      (@layout/action_bar_profile_icon) en la barra de herramientas.
+
+      Esto permite mostrar un CircleImageView personalizable como el ícono del menú,
+      que se usa para mostrar la foto de perfil del otro usuario en el chat.
+    -->
+    <item
+        android:id="@+id/action_view_profile"
+        android:title="Ver Perfil"
+        app:showAsAction="ifRoom"
+        app:actionLayout="@layout/action_bar_profile_icon" />
+
+</menu>

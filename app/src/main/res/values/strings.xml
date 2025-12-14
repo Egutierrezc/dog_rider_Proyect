@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la aplicación, visible en el launcher. -->
+    <string name="app_name">Dog Rider</string>
+
+    <!-- Strings de accesibilidad para el Navigation Drawer. -->
+    <string name="navigation_drawer_open">Abrir menú de navegación</string>
+    <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+
+</resources>

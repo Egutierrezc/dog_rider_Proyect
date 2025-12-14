@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Layout para un único ítem en la lista de mascotas del Dueño.
+  Utiliza una MaterialCardView para darle a cada mascota su propio contenedor visual.
+-->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="8dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    app:strokeColor="@color/dorado_claro"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Sección Izquierda: Imagen de la mascota -->
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/petPhotoImageView"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/ic_pets"
+            android:contentDescription="Foto de la mascota"
+            app:civ_border_color="@color/verde_claro"
+            app:civ_border_width="2dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Sección Central: Nombre y detalles de la mascota -->
+        <TextView
+            android:id="@+id/petNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6"
+            android:textColor="@color/texto_primario"
+            app:layout_constraintEnd_toStartOf="@+id/editPetButton"
+            app:layout_constraintStart_toEndOf="@+id/petPhotoImageView"
+            app:layout_constraintTop_toTopOf="@+id/petPhotoImageView"
+            tools:text="Nombre de la Mascota" />
+
+        <TextView
+            android:id="@+id/petDetailsTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
+            android:textColor="@color/texto_secundario"
+            app:layout_constraintBottom_toBottomOf="@+id/petPhotoImageView"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/petPhotoImageView"
+            app:layout_constraintTop_toBottomOf="@+id/petNameTextView"
+            tools:text="Raza: Golden Retriever, Edad: 3" />
+
+        <!-- Sección Derecha: Botones de Acción -->
+        <ImageButton
+            android:id="@+id/editPetButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Editar mascota"
+            android:padding="8dp"
+            android:src="@drawable/ic_edit"
+            app:layout_constraintEnd_toStartOf="@+id/deletePetButton"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/dorado_oscuro" />
+
+        <ImageButton
+            android:id="@+id/deletePetButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Eliminar mascota"
+            android:padding="8dp"
+            android:src="@drawable/ic_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/rojo_error" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
